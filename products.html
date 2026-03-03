@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Danh sách sản phẩm nguyên liệu coffee chất lượng cao">
+    <title>Sản Phẩm - Coffee Shop</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>☕ Coffee Shop</h1>
+                </div>
+                
+                <nav class="navbar" id="navbar">
+                    <a href="index.html" class="nav-link">Trang Chủ</a>
+                    <a href="products.html" class="nav-link active">Sản Phẩm</a>
+                    <a href="about.html" class="nav-link">Giới Thiệu</a>
+                    <a href="contact.html" class="nav-link">Liên Hệ</a>
+                </nav>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">🏠 Trang chủ</a> / <span>Sản phẩm</span>
+        </div>
+    </div>
+
+    <!-- Category Banner -->
+    <section class="category-banner">
+        <div class="container">
+            <div class="category-banner-header">
+                <h2 class="section-title">Danh Mục Sản Phẩm</h2>
+                <p class="section-subtitle">Khám phá các danh mục nguyên liệu coffee chất lượng cao</p>
+            </div>
+            <div class="category-banner-grid">
+                <div class="category-banner-card" data-category="hat-cafe">
+                    <div class="category-banner-img">
+                        <img src="img/Hat_coffee/OIP.jpg" alt="Hạt Coffee">
+                        <div class="category-banner-overlay"></div>
+                    </div>
+                    <div class="category-banner-info">
+                        <h3>☕ Hạt Coffee</h3>
+                        <p>Arabica, Robusta, Culi & Blend</p>
+                        <span class="category-banner-count">5 sản phẩm</span>
+                    </div>
+                </div>
+                <div class="category-banner-card" data-category="bot-cafe">
+                    <div class="category-banner-img">
+                        <img src="img/Bot_coffee/OIP (5).jpg" alt="Bột Coffee">
+                        <div class="category-banner-overlay"></div>
+                    </div>
+                    <div class="category-banner-info">
+                        <h3>🫘 Bột Coffee</h3>
+                        <p>Espresso, Cappuccino & Latte</p>
+                        <span class="category-banner-count">3 sản phẩm</span>
+                    </div>
+                </div>
+                <div class="category-banner-card" data-category="may-pha">
+                    <div class="category-banner-img">
+                        <img src="img/May_pha_coffee/Smeg.webp" alt="Máy Pha Coffee">
+                        <div class="category-banner-overlay"></div>
+                    </div>
+                    <div class="category-banner-info">
+                        <h3>⚙️ Máy Pha</h3>
+                        <p>Espresso, Drip & Xay</p>
+                        <span class="category-banner-count">4 sản phẩm</span>
+                    </div>
+                </div>
+                <div class="category-banner-card" data-category="dung-cu">
+                    <div class="category-banner-img">
+                        <img src="img/Dung_cu/hario.jpg" alt="Dụng Cụ Pha Chế">
+                        <div class="category-banner-overlay"></div>
+                    </div>
+                    <div class="category-banner-info">
+                        <h3>🔧 Dụng Cụ</h3>
+                        <p>Phin, Giấy lọc, Cân & Phụ kiện</p>
+                        <span class="category-banner-count">7 sản phẩm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Page -->
+    <section class="products-page">
+        <div class="container">
+            <div class="products-layout">
+                <!-- Sidebar Filter -->
+                <aside class="sidebar">
+                    <div class="filter-section">
+                        <h3>Tìm Kiếm</h3>
+                        <input type="text" id="searchInput" class="search-input" placeholder="Tìm sản phẩm...">
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3>Danh Mục</h3>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="all" checked>
+                                <span>Tất cả sản phẩm</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="hat-cafe">
+                                <span>Hạt Coffee</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="bot-cafe">
+                                <span>Bột Coffee</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="may-pha">
+                                <span>Máy Pha</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="dung-cu">
+                                <span>Dụng Cụ</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3>Sắp Xếp</h3>
+                        <select id="sortSelect" class="sort-select">
+                            <option value="default">Mặc định</option>
+                            <option value="name-asc">Tên: A-Z</option>
+                            <option value="name-desc">Tên: Z-A</option>
+                            <option value="price-asc">Giá: Thấp - Cao</option>
+                            <option value="price-desc">Giá: Cao - Thấp</option>
+                        </select>
+                    </div>
+                </aside>
+                
+                <!-- Products Grid -->
+                <main class="products-main">
+                    <div class="products-header">
+                        <h2>Tất Cả Sản Phẩm</h2>
+                        <p id="productCount">Hiển thị tất cả sản phẩm</p>
+                    </div>
+                    
+                    <div class="product-grid" id="productGrid">
+                        <!-- Products will be loaded here by JS -->
+                    </div>
+                    
+                    <div id="noResults" class="no-results" style="display: none;">
+                        <p>Không tìm thấy sản phẩm phù hợp</p>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details will be loaded here by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Coffee Shop</h3>
+                    <p>Nguyên liệu coffee chất lượng cao, phục vụ đam mê của bạn</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liên Kết</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="products.html">Sản Phẩm</a></li>
+                        <li><a href="about.html">Giới Thiệu</a></li>
+                        <li><a href="contact.html">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Sản Phẩm</h4>
+                    <ul>
+                        <li><a href="products.html?category=hat-cafe">Hạt Coffee</a></li>
+                        <li><a href="products.html?category=bot-cafe">Bột Coffee</a></li>
+                        <li><a href="products.html?category=may-pha">Máy Pha</a></li>
+                        <li><a href="products.html?category=dung-cu">Dụng Cụ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liên Hệ</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 0799 199 652</li>
+                        <li><i class="fas fa-envelope"></i> tramngochao052@gmail.com</li>
+                        <li><i class="fab fa-facebook-f"></i> <a href="https://www.facebook.com/hao.tram.51135/" target="_blank">Hảo Trầm</a></li>
+                        <li><i class="fab fa-tiktok"></i> <a href="https://www.tiktok.com/@haotram1007?_r=1&_t=ZS-93e0CLvtA2r" target="_blank">HaoTram1007</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>MSSV: 231A290043 – Nộp Bài Kiểm Tra Kết Thúc Học Phần</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/modal.js"></script>
+</body>
+</html>

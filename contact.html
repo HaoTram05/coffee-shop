@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liên hệ với Coffee Shop - Chúng tôi luôn sẵn sàng hỗ trợ bạn">
+    <title>Liên Hệ - Coffee Shop</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>☕ Coffee Shop</h1>
+                </div>
+                
+                <nav class="navbar" id="navbar">
+                    <a href="index.html" class="nav-link">Trang Chủ</a>
+                    <a href="products.html" class="nav-link">Sản Phẩm</a>
+                    <a href="about.html" class="nav-link">Giới Thiệu</a>
+                    <a href="contact.html" class="nav-link active">Liên Hệ</a>
+                </nav>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">🏠 Trang chủ</a> / <span>Liên hệ</span>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-header">
+                <h2>Liên Hệ Với Chúng Tôi</h2>
+                <p>Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn</p>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Điện Thoại</h3>
+                        <p>0799 199 652</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p>tramngochao052@gmail.com</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-share-nodes"></i></div>
+                        <h3>Mạng Xã Hội</h3>
+                        <ul class="social-list">
+                            <li><i class="fab fa-facebook-f"></i> <a href="https://www.facebook.com/hao.tram.51135/" target="_blank">Hảo Trầm</a></li>
+                            <li><i class="fab fa-tiktok"></i> <a href="https://www.tiktok.com/@haotram1007?_r=1&_t=ZS-93e0CLvtA2r" target="_blank">HaoTram1007</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-clock"></i></div>
+                        <h3>Giờ Làm Việc</h3>
+                        <p>Thứ 2 - Thứ 6: 8:00 - 18:00</p>
+                        <p>Thứ 7: 8:00 - 12:00</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Họ và Tên *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Số Điện Thoại</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Chủ Đề *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Nội Dung *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Gửi Tin Nhắn</button>
+                    </form>
+                    
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Cảm ơn bạn!</h3>
+                        <p>Tin nhắn của bạn đã được gửi thành công. Chúng tôi sẽ phản hồi trong thời gian sớm nhất.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Coffee Shop</h3>
+                    <p>Nguyên liệu coffee chất lượng cao, phục vụ đam mê của bạn</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liên Kết</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="products.html">Sản Phẩm</a></li>
+                        <li><a href="about.html">Giới Thiệu</a></li>
+                        <li><a href="contact.html">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Sản Phẩm</h4>
+                    <ul>
+                        <li><a href="products.html?category=hat-cafe">Hạt Coffee</a></li>
+                        <li><a href="products.html?category=bot-cafe">Bột Coffee</a></li>
+                        <li><a href="products.html?category=may-pha">Máy Pha</a></li>
+                        <li><a href="products.html?category=dung-cu">Dụng Cụ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liên Hệ</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 0799 199 652</li>
+                        <li><i class="fas fa-envelope"></i> tramngochao052@gmail.com</li>
+                        <li><i class="fab fa-facebook-f"></i> <a href="https://www.facebook.com/hao.tram.51135/" target="_blank">fb.com/hao.tram.51135</a></li>
+                        <li><i class="fab fa-tiktok"></i> <a href="https://www.tiktok.com/@haotram1007?_r=1&_t=ZS-93e0CLvtA2r" target="_blank">tiktok.com/@haotram1007</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>MSSV: 231A290043 – Nộp Bài Kiểm Tra Kết Thúc Học Phần</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script>
+        /* Xử lý form liên hệ */
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            /* Ẩn form và hiển thị thông báo thành công */
+            document.querySelector('.contact-form').style.display = 'none';
+            document.getElementById('formSuccess').style.display = 'block';
+            
+            /* Reset form sau 3 giây */
+            setTimeout(function() {
+                document.getElementById('contactForm').reset();
+                document.querySelector('.contact-form').style.display = 'block';
+                document.getElementById('formSuccess').style.display = 'none';
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
